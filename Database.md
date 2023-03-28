@@ -1,4 +1,4 @@
-##Сущности в базе данных:
+## Сущности в базе данных:
 # Сущность Owner
   * `id` - Серийный номер BIGINT PRIMARY KEY,
   * `chatId` - Телеграм id BIGINT NOT NULL UNIQUE,
