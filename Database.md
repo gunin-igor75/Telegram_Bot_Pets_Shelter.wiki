@@ -1,6 +1,6 @@
 ## Сущности в базе данных
 # Сущность Owner
-  id - Серийный номер BIGINT PRIMARY KEY,
+  `id` - Серийный номер BIGINT PRIMARY KEY,
   chatId - Телеграм BIGINT NOT NULL UNIQUE,
   firstname - Имя  VARCHAR,
   lastname  - Фамилия VARCHAR,
