@@ -25,7 +25,7 @@
 * `id` - Серийный номер BIGINT PRIMARY KEY,
 * `chatId` - Телеграм id BIGINT NOT NULL UNIQUE,    
 * `username` - Имя пользователя Телеграм VARCHAR,  
-* `tasks` - Список задач Set<Task>    
+* `tasks` - Список задач Set <Task> 
     
 # Сущность Report
   * `id` - Серийный номер BIGINT PRIMARY KEY, 
