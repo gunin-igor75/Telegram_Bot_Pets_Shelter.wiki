@@ -25,7 +25,7 @@
 * `id` - Серийный номер BIGINT PRIMARY KEY,
 * `chatId` - Телеграм id BIGINT NOT NULL UNIQUE,    
 * `username` - Имя пользователя Телеграм VARCHAR,  
-* `tasks` - Список задач Set <Task> 
+* `tasks` - Список задач TASK 
     
 # Сущность Report
   * `id` - Серийный номер BIGINT PRIMARY KEY, 
@@ -34,16 +34,17 @@
   * `healthStatus` - Cостояние здоровья TEXT,
   * `fileId` -  id файла VARCHAR
 
+# Сущность Blacklist
+* `id` - Серийный номер BIGINT PRIMARY KEY,
+* `chatId` - Телеграм id BIGINT NOT NULL UNIQUE, 
+* `username` - Имя пользователя Телеграм VARCHAR
+
 # Сущность Task
  * `id` - Серийный номер BIGINT PRIMARY KEY,
  * `done` - Сделано BOOLEAN,
  * `blackList` - черный список BLACKLIST, 
  * `volunteer` - волонтер VOLUNTEER
 
-# Сущность Blacklist
-* `id` - Серийный номер BIGINT PRIMARY KEY,
-* `chatId` - Телеграм id BIGINT NOT NULL UNIQUE, 
-* `username` - Имя пользователя Телеграм VARCHAR
 
 
    
